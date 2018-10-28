@@ -1,8 +1,8 @@
 # Handling
 
-## `handle(next: Function, shouldThrowOnUnhandled: boolean)`
+## The handle function
 
-`handle()` should be the entry point of all your lambdas. It will handle any kind of event from AWS.
+`handle(next: Function, shouldThrowOnUnhandled: boolean)` should be the entry point of all your lambdas. It will handle any kind of event from AWS.
 
 Handle takes 2 parameters: `next`, which is your controller function, and `shouldThrowOnUnhandled` that decides what to do when an unhandled event happens.
 
