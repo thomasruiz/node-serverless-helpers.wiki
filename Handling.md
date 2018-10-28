@@ -24,6 +24,15 @@ In case of errors, see below.
 
 All errors are caught by the handle function. The type of the errors is defined by the `name` property on the error thrown.
 
+If you throw an error in your controller, you can specify the HTTP status code by following this structure:
+
+```typescript
+throw {
+  statusCode: number,
+  body: any,
+};
+```
+
 If the error is a `ValidationError`, the HTTP status code returned is a 422. The error will have the following structure:
 
 ```json
@@ -44,7 +53,7 @@ If the error is a `ValidationError`, the HTTP status code returned is a 422. The
 }
 ```
 
-The data entries are the error messages returned by Joi.
+The data entries are the error messages returned by Joi. See [Validation](https://github.com/thomasruiz/node-serverless-helpers/wiki/Handling) for more info.
 
 ### Example
 
