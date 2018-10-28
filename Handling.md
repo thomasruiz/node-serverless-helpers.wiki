@@ -49,7 +49,7 @@ The data entries are the error messages returned by Joi.
 ### Example
 
 ```typescript
-export const handler = handle(async (event: APIGatewayEvent, context?: Context): Promise<APIGatewayProxyResult> => {
+export const handler = handle(async (event: APIGatewayEvent): Promise<string> => {
   return 'hello world';
 });
 ```
