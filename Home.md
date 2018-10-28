@@ -5,5 +5,5 @@ developing lambda functions in NodeJS.
 
 ## Features
 
-  - [Handling]
-  - [Validation]
+  - [Handling](https://github.com/thomasruiz/node-serverless-helpers/wiki/Handling)
+  - [Validation](https://github.com/thomasruiz/node-serverless-helpers/wiki/Validation)
